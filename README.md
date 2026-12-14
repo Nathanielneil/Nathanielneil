@@ -1,4 +1,6 @@
-[![Home Page](./assets/home-page.svg)](https://nathanielneil.github.io/)
+<p align="center">
+  <a href="https://nathanielneil.github.io/"><img src="./assets/personal-homepage.svg" width="212" height="36" alt="Personal Homepage" /></a>
+</p>
 
 <h2>Engineering stack:&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=python,cpp,c,pytorch,tensorflow,opencv,ros,linux,docker,git,matlab,unreal,cmake" width="455" alt="Python, C++, C, PyTorch, TensorFlow, OpenCV, ROS, Linux, Docker, Git, MATLAB, Unreal Engine and CMake" align="absmiddle" />
