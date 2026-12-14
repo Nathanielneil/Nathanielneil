@@ -2,14 +2,6 @@
   <a href="https://nathanielneil.github.io/"><img src="./assets/personal-homepage.svg" width="212" height="36" alt="Personal Homepage" /></a>
 </p>
 
-<h2>Engineering stack:&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,pytorch,tensorflow,opencv,ros,linux,docker,git,matlab,unreal,cmake" width="455" alt="Python, C++, C, PyTorch, TensorFlow, OpenCV, ROS, Linux, Docker, Git, MATLAB, Unreal Engine and CMake" align="absmiddle" />
-  <img src="./assets/cuda.svg" width="32" height="32" alt="CUDA" align="absmiddle" />
-  <img src="./assets/huggingface.svg" width="32" height="32" alt="Hugging Face" align="absmiddle" />
-</h2>
-
-## GitHub telemetry
-<div align="center"><img src="https://github-readme-activity-graphkayan.vercel.app/graph?username=Nathanielneil&bg_color=0d1117&color=8b949e&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&hide_title=true&height=280" width="900" alt="Commit activity graph" /></div>
 <h2>Contribution map</h2>
 
 <p align="center">
