@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://nathanielneil.github.io/"><img src="./assets/personal-homepage.svg" width="212" height="36" alt="Personal Homepage" /></a>
-</p>
-
 <h2>Contribution map</h2>
 
 <p align="center">
